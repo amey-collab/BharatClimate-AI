@@ -1,0 +1,30 @@
+# Python environments and generated files
+.venv/
+.venv*/
+__pycache__/
+*.py[cod]
+
+# JavaScript dependencies and build output
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Local configuration and editor state
+.env
+.env.*
+!.env.example
+frontend/.env
+frontend/.env.*
+!.env.example
+.vscode/
+.idea/
+
+# Local databases and transient SQLite files
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Operating system files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,82 @@
+{
+  "temperature": {
+    "mae": 1.5429,
+    "rmse": 1.8732,
+    "r2": 0.8991
+  },
+  "rainfall": {
+    "mae": 3.7732,
+    "rmse": 10.1584,
+    "r2": 0.3138
+  },
+  "sequence_length": 30,
+  "training_rows": 970339,
+  "trained_at": 1781900762,
+  "base_features": [
+    "avg_temp",
+    "min_temp",
+    "max_temp",
+    "rainfall",
+    "wind_speed",
+    "air_pressure",
+    "elevation"
+  ],
+  "engineered_features": [
+    "day_sin",
+    "day_cos",
+    "month_sin",
+    "month_cos",
+    "temp_7d_mean",
+    "rain_7d_mean",
+    "temp_lag_1",
+    "rain_lag_1"
+  ],
+  "temperature_hyperparameters": {
+    "units": 64,
+    "dropout": 0.18,
+    "learning_rate": 0.001,
+    "batch_size": 32,
+    "trained_epochs": 1,
+    "validation_loss": 0.001212
+  },
+  "rainfall_hyperparameters": {
+    "units": 64,
+    "dropout": 0.18,
+    "learning_rate": 0.001,
+    "batch_size": 32,
+    "trained_epochs": 1,
+    "validation_loss": 0.000437
+  },
+  "temperature_features": [
+    "avg_temp",
+    "min_temp",
+    "max_temp",
+    "rainfall",
+    "wind_speed",
+    "air_pressure",
+    "elevation",
+    "day_sin",
+    "day_cos",
+    "month_sin",
+    "month_cos",
+    "temp_7d_mean",
+    "rain_7d_mean",
+    "temp_lag_1",
+    "rain_lag_1"
+  ],
+  "rainfall_features": [
+    "rainfall",
+    "avg_temp",
+    "wind_speed",
+    "air_pressure",
+    "elevation",
+    "day_sin",
+    "day_cos",
+    "month_sin",
+    "month_cos",
+    "temp_7d_mean",
+    "rain_7d_mean",
+    "temp_lag_1",
+    "rain_lag_1"
+  ]
+}

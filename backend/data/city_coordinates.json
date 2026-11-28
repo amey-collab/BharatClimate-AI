@@ -1,0 +1,42 @@
+{
+  "Ahmedabad, Gujarat": {
+    "lat": 23.0215374,
+    "lon": 72.5800568
+  },
+  "Bengaluru, Karnataka": {
+    "lat": 12.9767936,
+    "lon": 77.590082
+  },
+  "Bhopal, Madhya Pradesh": {
+    "lat": 23.2584857,
+    "lon": 77.401989
+  },
+  "Chennai, Tamil Nadu": {
+    "lat": 13.0836939,
+    "lon": 80.270186
+  },
+  "Delhi, Delhi": {
+    "lat": 28.6138954,
+    "lon": 77.2090057
+  },
+  "Hyderabad, Telangana": {
+    "lat": 17.360589,
+    "lon": 78.4740613
+  },
+  "Jaipur, Rajasthan": {
+    "lat": 26.9154576,
+    "lon": 75.8189817
+  },
+  "Kolkata, West Bengal": {
+    "lat": 22.5726459,
+    "lon": 88.3638953
+  },
+  "Lucknow, Uttar Pradesh": {
+    "lat": 26.8381,
+    "lon": 80.9346001
+  },
+  "Mumbai, Maharashtra": {
+    "lat": 19.054999,
+    "lon": 72.8692035
+  }
+}
